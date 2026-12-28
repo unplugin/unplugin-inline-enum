@@ -78,7 +78,7 @@
     "eslint": "^10.12.0",
     "prettier": "^3.9.10",
     "rolldown": "1.2.14",
-    "rollup": "^4.64.5",
+    "rollup": "^5.0.0",
     "tsdown": "^0.23.1",
     "tsdown-preset-sxzz": "^0.7.1",
     "typescript": "^6.0.3",
